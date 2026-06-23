@@ -1,0 +1,28 @@
+POST http://localhost:3000/Videos
+Content-Type: application/json
+
+{
+
+"title":"Undertale music",
+"description": "",
+"duration":200
+}
+###
+
+GET http://localhost:3000/Videos
+
+
+###
+
+PUT http://localhost:3000/Videos/1701db25-0d82-4c22-a70c-b65a2500dc12
+Content-Type: application/json
+
+{
+"title":"Undertale musicc",
+"description": "",
+"duration":200
+}
+
+###
+DELETE http://localhost:3000/Videos/97be4ff5-43c3-4671-a864-2faa2c7315fe
+
